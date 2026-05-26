@@ -1,0 +1,578 @@
+[
+  {
+    "path": "output\\126-Article Text-202-1-10-20181213\\qwen35-9b\\eval_126-Article Text-202-1-10-20181213.json",
+    "content": {
+      "rouge_score": 0.12491252380458576,
+      "content_score": 2.588235294117647,
+      "design_score": 3.823529411764706,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, providing a coherent narrative about the study's purpose, background, methodology, results, and analysis. However, while the background includes the author's name and title of the study, it lacks essential contextual details such as the institution, date of presentation, and acknowledgments/conclusion. These omissions prevent it from achieving the highest score despite its well-organized flow and engaging content.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\14-Math-1\\qwen35-9b\\eval_14-Math-1.json",
+    "content": {
+      "rouge_score": 0.27123825713679744,
+      "content_score": 3.4615384615384617,
+      "design_score": 4.0,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one in a coherent manner, starting with an introduction to linear programming (LP), its applications, and the focus of the presentation, followed by detailed explanations of LP components, modeling steps, and solving methods. The inclusion of a real-life case study further enhances the logical flow. However, while the author is mentioned in the background information, other essential background details such as the date, institution, and acknowledgments/conclusion are missing. This omission prevents the presentation from achieving the highest score, as comprehensive background information is a requirement for a 5-point evaluation.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\20190810_BearTrap_Grave01\\qwen35-9b\\eval_20190810_BearTrap_Grave01.json",
+    "content": {
+      "rouge_score": 0.170259403277267,
+      "content_score": 3.4166666666666665,
+      "design_score": 4.166666666666667,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with each slide building upon the previous one in a coherent manner. The flow starts with an overview of the dataset, progresses through image alignment, camera calibration, and reconstruction workflows, and concludes with detailed outputs and system specifications. Transitions between sections are smooth, and the content is well-organized. Additionally, basic background information about the author and the title of the presentation is provided. However, the background information is not comprehensive, as it lacks details such as the date, institution, and acknowledgments or conclusion. This prevents it from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\202310_GENERAL_OMERO_Material_09_More\\qwen35-9b\\eval_202310_GENERAL_OMERO_Material_09_More.json",
+    "content": {
+      "rouge_score": 0.26599748606219376,
+      "content_score": 3.25,
+      "design_score": 3.8333333333333335,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, progressing from general instructions and licensing terms to specific tools and their functionalities. However, while the background information includes the author and title, it lacks essential details such as the institution, date, and acknowledgments/conclusion. These omissions prevent the presentation from achieving the highest score despite its strong logical flow.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\219-222_RRIJM18030645\\qwen35-9b\\eval_219-222_RRIJM18030645.json",
+    "content": {
+      "rouge_score": 0.1779381727404624,
+      "content_score": 3.0,
+      "design_score": 3.8,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. The slides are well-organized and follow a coherent narrative, starting with the study's objectives and contributions, moving through the role of social media in marketing, consumer behavior, and decision-making processes, and concluding with the study's findings and implications. However, while the presentation includes some background information (author and title), it lacks comprehensive details such as the date of the presentation, institution, and acknowledgments/conclusion. This omission prevents it from achieving the highest score, as these elements are essential for a fully detailed and comprehensive background.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\37-105-1-PB (3)\\qwen35-9b\\eval_37-105-1-PB (3).json",
+    "content": {
+      "rouge_score": 0.27113237172977595,
+      "content_score": 3.1176470588235294,
+      "design_score": 3.6470588235294117,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, creating a coherent narrative about study habits, their importance, and recommendations for improvement. The slides are well-organized, covering definitions, significance, methodology, analysis, and conclusions. However, while the background information includes the author and title, it lacks detailed contextual information such as the institution, date, and acknowledgments/conclusion. This omission prevents the presentation from achieving the highest score as per the criteria.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\75-77_RRIJM180309014\\qwen35-9b\\eval_75-77_RRIJM180309014.json",
+    "content": {
+      "rouge_score": 0.3506431588615771,
+      "content_score": 3.0,
+      "design_score": 3.5,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a cohesive narrative about women's empowerment in India. The presentation begins by introducing the topic and its importance, followed by definitions, policy frameworks, statistical data, factors affecting empowerment, and specific focus areas like education and governance. It concludes with recommendations and emphasizes the importance of addressing barriers for sustainable development. However, while the logical flow is strong, the background information provided is basic and lacks comprehensive details such as the date of the presentation, institutional affiliation, and acknowledgments/conclusion. These omissions prevent the presentation from achieving the highest score level.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\A Practical Guide to Preprints_1\\qwen35-9b\\eval_A Practical Guide to Preprints_1.json",
+    "content": {
+      "rouge_score": 0.17932129939020755,
+      "content_score": 3.375,
+      "design_score": 4.125,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with each slide building on the previous one to provide a comprehensive understanding of preprints. The narrative begins with an introduction to the purpose of the guide, followed by definitions, benefits, challenges, historical context, and practical workflows for researchers and the public. The transitions between sections are smooth and logical, ensuring coherence. Additionally, the presentation includes basic background information such as the author (Nguyen Khac An) and the title ('Preprints Purpose Practice and Public Interpretation'). However, it lacks detailed and comprehensive background information, such as the date of the presentation or acknowledgments/conclusion, which prevents it from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Active_Interfaces_-_Assessment_and_Demonstration_-_Knowledge_and_Technology_Transfer\\qwen35-9b\\eval_Active_Interfaces_-_Assessment_and_Demonstration_-_Knowledge_and_Technology_Transfer.json",
+    "content": {
+      "rouge_score": 0.18875654590146035,
+      "content_score": 3.2222222222222223,
+      "design_score": 3.6666666666666665,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with each slide building on the previous one to create a coherent narrative. The transitions between sections are smooth, as the content flows logically from introducing the concept of knowledge and technology transfer to discussing patents, product development, dissemination strategies, and professional education efforts. However, while the background provides the author's name and the presentation title, it lacks comprehensive details such as the date, institution, and acknowledgments/conclusion. These omissions prevent the presentation from achieving the highest score.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\Active_Interfaces_-_Assessment_and_Demonstration_-_Pilot_and_Demonstration_Projects\\qwen35-9b\\eval_Active_Interfaces_-_Assessment_and_Demonstration_-_Pilot_and_Demonstration_Projects.json",
+    "content": {
+      "rouge_score": 0.2282003347681945,
+      "content_score": 3.2222222222222223,
+      "design_score": 3.888888888888889,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, providing a coherent narrative about pilot and demonstration projects for coloured PV modules. However, the background information is incomplete, as it lacks details about the speaker and the date of the presentation. While the author is mentioned, other essential contextual elements like acknowledgments or a conclusion are missing, which prevents the presentation from achieving a higher score.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\Andrews-PH_2020_report-impact-global-south_v1\\qwen35-9b\\eval_Andrews-PH_2020_report-impact-global-south_v1.json",
+    "content": {
+      "rouge_score": 0.16690202595243805,
+      "content_score": 3.066666666666667,
+      "design_score": 3.933333333333333,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, creating a coherent narrative that progresses logically from the purpose of the report to the recommendations for action. The inclusion of background information, such as the author, researcher, supervisor, and research period, adds context to the presentation. However, while the background information is provided, it is relatively basic and does not include acknowledgments or a formal conclusion, which would have further enhanced the comprehensiveness and engagement of the narrative structure.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\AOSP Summary Brochure v6 HR\\qwen35-9b\\eval_AOSP Summary Brochure v6 HR.json",
+    "content": {
+      "rouge_score": 0.2370919835516664,
+      "content_score": 3.3333333333333335,
+      "design_score": 3.9166666666666665,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative about the African Open Science Platform (AOSP) and its role in addressing challenges and opportunities in Africa's data-driven future. The slides are well-organized, covering key topics such as the impacts of the Digital Revolution, Open Science, the challenges faced by Africa, and the objectives and strategies of the AOSP. However, the presentation lacks essential background information, such as the date of the presentation and acknowledgments/conclusion, which would provide additional context and completeness to the narrative.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\Benefits of Open Education - Evidence-based references_v4\\qwen35-9b\\eval_Benefits of Open Education - Evidence-based references_v4.json",
+    "content": {
+      "rouge_score": 0.16197623035352393,
+      "content_score": 3.0,
+      "design_score": 3.769230769230769,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative about Open Education, its benefits, barriers, and strategies for adoption. The presentation also includes essential background information, such as the author (Nguyen Khac An) and the date (September 2024). However, while the background information is provided, it lacks comprehensive details such as acknowledgments or a formal conclusion. Therefore, it meets the criteria for a score of 4 points.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Bibliodiversity paper - final\\qwen35-9b\\eval_Bibliodiversity paper - final.json",
+    "content": {
+      "rouge_score": 0.18080910956225918,
+      "content_score": 3.111111111111111,
+      "design_score": 4.055555555555555,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, creating a coherent narrative that explores the concept of bibliodiversity from its importance to the barriers it faces, and finally to actionable solutions and commitments. The inclusion of background information, such as the author (Nguyen Khac An) and the date (April 15, 2020), ensures that the presentation provides basic context. However, it lacks comprehensive details such as acknowledgments or the institution associated with the work, which would elevate the background information to a more detailed level. As such, the presentation meets the criteria for a score of 4 points.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Ch01_Introduction\\qwen35-9b\\eval_Ch01_Introduction.json",
+    "content": {
+      "rouge_score": 0.38935281338076566,
+      "content_score": 3.090909090909091,
+      "design_score": 3.8181818181818183,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative around the book's purpose, the Data Champion programme, the rationale for promoting good RDM practices, and the intended outcomes. The inclusion of background information about the author, speaker, and date adds essential context, ensuring the audience understands the presentation's origin and relevance. Furthermore, the citation details and links to the publication provide a comprehensive conclusion that anchors the presentation effectively. The narrative structure is engaging, meticulously organized, and includes detailed background information, meeting all criteria for a 5-point score.",
+        "score": 5
+      }
+    }
+  },
+  {
+    "path": "output\\Ch03_Keep calm\\qwen35-9b\\eval_Ch03_Keep calm.json",
+    "content": {
+      "rouge_score": 0.2542841303316475,
+      "content_score": 3.230769230769231,
+      "design_score": 4.076923076923077,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. The slides are organized in a way that introduces the problem (challenges with paper notebooks), explains the solution (electronic lab notebooks, or ELNs), outlines their features and benefits, and concludes with strategies for implementation. However, the background information provided is minimal, including only the author's name and the title of the presentation. It lacks comprehensive details such as the date, institution, and acknowledgments/conclusion, which are necessary for a higher score. While the narrative is coherent and well-structured, the absence of detailed background information prevents it from achieving the highest level of evaluation.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\CoCo_PB1_EN_Final_v2\\qwen35-9b\\eval_CoCo_PB1_EN_Final_v2.json",
+    "content": {
+      "rouge_score": 0.25011536220094266,
+      "content_score": 3.3333333333333335,
+      "design_score": 4.333333333333333,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, covering the objectives, findings, and implications of the CoCo project in a coherent manner. The narrative flow is well-organized, starting with an introduction to the project, followed by the study's findings, and concluding with methodological details. Basic background information, such as the author (Nguyen Khac An) and the data collection period (April 1–8, 2020), is included. However, the presentation lacks comprehensive details, such as acknowledgments or a formal conclusion, which would elevate it to the highest scoring level.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\declaration-may2019\\qwen35-9b\\eval_declaration-may2019.json",
+    "content": {
+      "rouge_score": 0.19012390871836363,
+      "content_score": 3.0,
+      "design_score": 3.857142857142857,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections, as each slide builds upon the previous one in a coherent manner. The narrative effectively introduces the topic, outlines the challenges, and concludes with actionable recommendations. Additionally, the presentation includes detailed and comprehensive background information, such as the author, speaker, date, and acknowledgment of supporting organizations. The inclusion of these elements enhances the contextual understanding of the audience and meets the highest standards of organization and engagement.",
+        "score": 5
+      }
+    }
+  },
+  {
+    "path": "output\\declaration-may2019-v2\\qwen35-9b\\eval_declaration-may2019-v2.json",
+    "content": {
+      "rouge_score": 0.19405405049749602,
+      "content_score": 3.0,
+      "design_score": 4.0,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. The slides are organized in a coherent manner, progressing from an introduction of the declaration and its aims, through evidence and recommendations, to a call to action and acknowledgments. However, while the background information includes the speaker's name and date, it does not provide comprehensive details such as acknowledgments or a conclusion slide explicitly summarizing the key takeaways. Additionally, while the slide descriptions mention the roles of MCAA and Eurodoc and the symposium, these details are not sufficiently detailed to meet the highest standard for comprehensive background information.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Design and Fabrication of Agricultural Waste Shredder Machine -HBRP Publiction (1)1\\qwen35-9b\\eval_Design and Fabrication of Agricultural Waste Shredder Machine -HBRP Publiction (1)1.json",
+    "content": {
+      "rouge_score": 0.18135469363441714,
+      "content_score": 3.066666666666667,
+      "design_score": 3.8666666666666667,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative that guides the audience through the purpose, background, design, and fabrication process of the Agricultural Waste Shredder. The inclusion of background information about the author (Nguyen Khac An) and the title of the project ('Agricultural Waste Shredder Design and Fabrication') ensures that basic context is provided. However, the presentation lacks detailed and comprehensive background information, such as the date of the presentation, the institution involved, or acknowledgments/conclusions, which are required for a perfect score. While the logical flow is strong and well-organized, the absence of these additional contextual details prevents the presentation from reaching the highest level of evaluation.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\DigCurV_CURATE_Game_Record Sheet\\qwen35-9b\\eval_DigCurV_CURATE_Game_Record Sheet.json",
+    "content": {
+      "rouge_score": 0.09811320306765774,
+      "content_score": 3.1,
+      "design_score": 3.9,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, maintaining coherence and providing detailed instructions for the group activity. However, while the background information includes the author and title, it lacks essential details such as the date, institution, and acknowledgments/conclusion. This omission prevents the presentation from achieving the highest score, as comprehensive background information is required for a 5-point evaluation.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\DOIBoost\\qwen35-9b\\eval_DOIBoost.json",
+    "content": {
+      "rouge_score": 0.1714397421876291,
+      "content_score": 3.125,
+      "design_score": 4.0625,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative that explains the problem, the proposed solution (DOIBoost), its construction, deployment, and evaluation. However, the presentation lacks essential background information, such as the date of the presentation and acknowledgments or a conclusion. While the speaker's name is provided, the absence of these other key details prevents the presentation from achieving a higher score.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\ecsa_characteristics_of_citizen_science_-_v1_final\\qwen35-9b\\eval_ecsa_characteristics_of_citizen_science_-_v1_final.json",
+    "content": {
+      "rouge_score": 0.22878110607879587,
+      "content_score": 3.0,
+      "design_score": 3.8,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative. However, while the presentation includes essential background information such as the author's name and the title of the document, it lacks comprehensive details like the date, institution, and acknowledgments/conclusion. These omissions prevent it from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\ECSA_Ten_principles_of_CS_Chinese\\qwen35-9b\\eval_ECSA_Ten_principles_of_CS_Chinese.json",
+    "content": {
+      "rouge_score": 0.24579831493949608,
+      "content_score": 3.142857142857143,
+      "design_score": 3.5,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and well-organized logical structure, with each slide building on the previous one to create a cohesive narrative about public science principles, governance, and impact. The transitions between sections are smooth, as the content flows logically from introducing the concept of public science to discussing its flexibility, core principles, goals, mutual benefits, governance, open data, participant recognition, evaluation, and leadership responsibilities. Additionally, the presentation includes basic background information, such as the author (Nguyen Khac An) and the title ('Public Science Principles Governance and Impact'). However, it lacks detailed and comprehensive background information, such as the date of the presentation, the institution involved, and acknowledgments or a formal conclusion. These omissions prevent it from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\ECSA_Ten_principles_of_CS_German\\qwen35-9b\\eval_ECSA_Ten_principles_of_CS_German.json",
+    "content": {
+      "rouge_score": 0.2773973348047077,
+      "content_score": 3.0,
+      "design_score": 4.0,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with each slide building on the previous one to provide a comprehensive overview of the 'Ten Principles of Citizen Science.' The transitions between sections are smooth, and the content is well-organized. However, the presentation lacks essential background information, such as the date, institution, and acknowledgments/conclusion. While the author's name is provided, the absence of these additional details prevents the presentation from achieving a higher score.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\ECSA_Ten_principles_of_CS_Polish\\qwen35-9b\\eval_ECSA_Ten_principles_of_CS_Polish.json",
+    "content": {
+      "rouge_score": 0.2116132119738233,
+      "content_score": 2.9,
+      "design_score": 3.9,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, creating a coherent narrative about civic science, its principles, benefits, processes, and considerations. However, the background information provided is minimal, as it only mentions the author's name ('Nguyen Khac An') without including the date, institution, or acknowledgments/conclusion. This lack of comprehensive background information prevents the presentation from achieving the highest score.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\feb-2020-joint-statement\\qwen35-9b\\eval_feb-2020-joint-statement.json",
+    "content": {
+      "rouge_score": 0.29538060660707965,
+      "content_score": 3.0,
+      "design_score": 3.4444444444444446,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative about the call for EU legislation to ensure the free circulation of publicly funded scientific knowledge. The background information includes the author and the date, which adds basic context. However, it lacks comprehensive details such as acknowledgments or institutional affiliations, which would elevate the presentation to the highest score level.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Fеruza Yuldashеva\\qwen35-9b\\eval_Fеruza Yuldashеva.json",
+    "content": {
+      "rouge_score": 0.2533724292071775,
+      "content_score": 3.0,
+      "design_score": 3.857142857142857,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative about the importance of oral speech and its development in children. The topics flow logically, starting with the cultural and social significance of oral speech, moving into specific aspects such as pronunciation, fluency, and grammar, and concluding with practical methods for teaching and collaboration. However, while the background information includes the author and title, it lacks comprehensive details such as the date, institution, and acknowledgments/conclusion, which are necessary for a higher score. Therefore, the presentation meets the criteria for a 4-point evaluation but does not reach the meticulous organization and detailed background required for a 5-point score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\General+Finnish+DMP+guidance+2021_ENG\\qwen35-9b\\eval_General+Finnish+DMP+guidance+2021_ENG.json",
+    "content": {
+      "rouge_score": 0.29033456779535666,
+      "content_score": 2.9411764705882355,
+      "design_score": 4.0588235294117645,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a cohesive narrative about the importance, structure, and implementation of a Data Management Plan (DMP). The content is well-organized, covering key aspects such as the definition of data, FAIR principles, ethical considerations, storage, and long-term preservation. However, while the background information includes the author and title, it lacks comprehensive details such as the date of the presentation, the institution associated with it, and acknowledgments or a formal conclusion. These missing elements prevent the presentation from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\General+Finnish+DMP+guidance+2021_SWE\\qwen35-9b\\eval_General+Finnish+DMP+guidance+2021_SWE.json",
+    "content": {
+      "rouge_score": 0.22705683606217872,
+      "content_score": 3.0,
+      "design_score": 3.8421052631578947,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative about the purpose, creation, and implementation of a Data Management Plan (DMP). The content is well-organized, covering all essential aspects of a DMP, such as its definition, importance, core components, ethical considerations, and compliance with legal standards. However, while the background section provides the author's name and part of the title, it lacks comprehensive details such as the date of the presentation, the institution, and acknowledgments or a formal conclusion. These omissions prevent the presentation from achieving the highest score, as the background information is not fully detailed and comprehensive.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\ghf_openvillage_poster_2020_en\\qwen35-9b\\eval_ghf_openvillage_poster_2020_en.json",
+    "content": {
+      "rouge_score": 0.23927633034799695,
+      "content_score": 3.5,
+      "design_score": 3.85,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure with smooth transitions between sections. Each slide builds on the previous one, creating a coherent narrative that emphasizes the importance of community-driven, freely reproducible health technologies. The examples provided (e.g., alcohol-based hand rub, WikiMed, 3D-printed prosthetics, open-sourced MRI, and portable ultrasound devices) reinforce the central theme and are well-integrated into the flow. However, while the background information includes the author's name (Nguyen Khac An), it lacks other essential details such as the date, institution, and acknowledgments/conclusion. This omission prevents the presentation from achieving the highest score, as comprehensive background information is a requirement for a perfect score.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\IN-FDM-BB_Zertifikatskurs_C-Literaturverzeichnis_2024\\qwen35-9b\\eval_IN-FDM-BB_Zertifikatskurs_C-Literaturverzeichnis_2024.json",
+    "content": {
+      "rouge_score": 0.15419094201609967,
+      "content_score": 2.9375,
+      "design_score": 3.9375,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, covering the course context, modules, and specific content in a coherent manner. The presentation includes detailed background information, such as the author, speakers, and date (Spring School 2024). Additionally, acknowledgments to contributors and publishers are explicitly mentioned, along with the documentation of course content on Zenodo. The narrative structure is engaging, as it provides a comprehensive overview of the course while integrating resources, tools, and practical examples to support understanding. The inclusion of licensing details, DOIs, and references to FAIR Data Principles and Open Science further enhances its contextual depth and relevance. Overall, the presentation meets the highest standards of organization, coherence, and contextual information.",
+        "score": 5
+      }
+    }
+  },
+  {
+    "path": "output\\Liber_OS_training\\qwen35-9b\\eval_Liber_OS_training.json",
+    "content": {
+      "rouge_score": 0.206672283504478,
+      "content_score": 3.6470588235294117,
+      "design_score": 4.0588235294117645,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative about Open Science and its associated skills, training initiatives, and the role of libraries. However, the provided summary lacks essential background information, such as the date of the presentation, the institution associated with the author, and acknowledgments or conclusions. While the author's name is mentioned, the absence of these additional details prevents the presentation from achieving a higher score.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\Map of Financial Flows_Poster_Figure_5\\qwen35-9b\\eval_Map of Financial Flows_Poster_Figure_5.json",
+    "content": {
+      "rouge_score": 0.4269274981059338,
+      "content_score": 3.2222222222222223,
+      "design_score": 3.5555555555555554,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with each slide building upon the previous one to provide a coherent narrative about Swiss university funding flows. The transitions between slides are smooth, and the content is logically sequenced. However, while the background information includes the author's name and the title of the presentation, it lacks additional essential details such as the date, institution, and acknowledgments/conclusion. This omission prevents the presentation from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Open Science as Part of Research Culture\\qwen35-9b\\eval_Open Science as Part of Research Culture.json",
+    "content": {
+      "rouge_score": 0.18433179352620305,
+      "content_score": 3.0,
+      "design_score": 3.8666666666666667,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative about open science. The presentation begins with an introduction to the context and purpose of open science, followed by definitions, governance frameworks, perspectives, benefits, limitations, enabling factors, values, opportunities, challenges, societal benefits, and communication aspects. This logical progression ensures the audience can follow the argument effectively. However, while the background information includes the author and title, it lacks essential details such as the date of the presentation, institution affiliation, and acknowledgments or conclusions. These omissions prevent the presentation from reaching the highest score level as per the criteria.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\Open Science Training and Skilling Initiatives in Europe_Denmark\\qwen35-9b\\eval_Open Science Training and Skilling Initiatives in Europe_Denmark.json",
+    "content": {
+      "rouge_score": 0.16282341801834624,
+      "content_score": 2.933333333333333,
+      "design_score": 3.8666666666666667,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative flow from the initiative's overview to its challenges and lessons learned. However, while the background information includes the author and title of the presentation, it lacks comprehensive details such as the date, institution, or acknowledgments/conclusion. This omission prevents the presentation from meeting the highest standard of contextual completeness.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Open Science Training and Skilling Initiatives in Europe_Spain UC3M\\qwen35-9b\\eval_Open Science Training and Skilling Initiatives in Europe_Spain UC3M.json",
+    "content": {
+      "rouge_score": 0.19213174344026998,
+      "content_score": 2.4166666666666665,
+      "design_score": 3.5833333333333335,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a generally clear and logical structure, with smooth transitions between sections. The slides are organized in a way that introduces the initiative, provides background information, and elaborates on its management, skills training, and priorities. However, there are notable gaps in essential background information. While the author's name and title are provided, the institution and date of the presentation are missing, and acknowledgments or a conclusion are not explicitly mentioned. Additionally, several slides lack specific details, which affects the overall coherence and completeness of the narrative. These omissions prevent the presentation from achieving a higher score, as it does not meet the standards for comprehensive background information or meticulous organization.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\Open Science Training and Skilling Initiatives in Europe_UK\\qwen35-9b\\eval_Open Science Training and Skilling Initiatives in Europe_UK.json",
+    "content": {
+      "rouge_score": 0.27912931644777295,
+      "content_score": 3.0,
+      "design_score": 3.5833333333333335,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure with smooth transitions between sections. Each slide builds upon the previous one, covering the origins, policies, workshops, coordination, target audiences, impact, lessons learned, and challenges of the UK Open Science initiative. However, while the background information includes the author's name and title, it lacks comprehensive details such as the institution, date, and acknowledgments/conclusion. This omission prevents the presentation from achieving the highest score, as these elements are essential for providing full contextual information.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Remote_work_UA_scholars_At_risk_V2\\qwen35-9b\\eval_Remote_work_UA_scholars_At_risk_V2.json",
+    "content": {
+      "rouge_score": 0.13716027114010879,
+      "content_score": 2.3529411764705883,
+      "design_score": 3.7058823529411766,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. It begins with an introduction to the context of the war in Ukraine and its impact on scholars, followed by a needs assessment and specific challenges faced by Ukrainian scholars. The presentation then transitions into solutions, including short-term, medium-term, and long-term strategies. However, the lack of detailed content in several slides and the absence of comprehensive background information (e.g., date and acknowledgments) detracts from its coherence and completeness. While the speaker's name is provided, the date is missing, and there are no acknowledgments or a formal conclusion mentioned. These omissions prevent the presentation from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Report_intl\\qwen35-9b\\eval_Report_intl.json",
+    "content": {
+      "rouge_score": 0.18571643842873448,
+      "content_score": 3.176470588235294,
+      "design_score": 3.9411764705882355,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, providing a coherent narrative that progresses logically from the purpose of the study to the results and curated lists of programmes. However, while the presentation includes some background information (author and title), it lacks comprehensive details such as the date of the presentation, the institution associated with the study, and acknowledgments or a formal conclusion. These omissions prevent it from reaching the highest score level.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Society in the 21st century_Andreas_Herteux\\qwen35-9b\\eval_Society in the 21st century_Andreas_Herteux.json",
+    "content": {
+      "rouge_score": 0.2650847414847119,
+      "content_score": 3.2,
+      "design_score": 4.066666666666666,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative that thoroughly explores the concept of collective individualism. The flow is logical, starting with an introduction to the concept, followed by its definition, historical and societal roots, and then delving into specific dynamics like milieu struggles, behavioral capitalism, and identification dissonance. However, while the presentation includes basic background information such as the author and title, it lacks detailed and comprehensive background elements like the date, institution, and acknowledgments/conclusion. This omission prevents it from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Studie_Pflege_Homo_stimulus_Ausbildung_Andreas_Herteux\\qwen35-9b\\eval_Studie_Pflege_Homo_stimulus_Ausbildung_Andreas_Herteux.json",
+    "content": {
+      "rouge_score": 0.2071901564353158,
+      "content_score": 3.0,
+      "design_score": 3.75,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative flow. However, the provided summary lacks essential background information, such as the date of the presentation, the institution associated with the research, and acknowledgments or conclusions. While the author's name is mentioned, this alone does not fulfill the requirement for comprehensive background information.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\SUPP 01 - SR in CRA 2016 Workshop Agenda\\qwen35-9b\\eval_SUPP 01 - SR in CRA 2016 Workshop Agenda.json",
+    "content": {
+      "rouge_score": 0.18288778398822564,
+      "content_score": 3.066666666666667,
+      "design_score": 3.8666666666666667,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative flow. The thematic workstreams (problem formulation and SR quality improvement) are consistently emphasized throughout the presentation, and the outputs and post-workshop plans are logically tied to the workshop's objectives. Additionally, the background information provided includes the author, date, and speaker details, which meet the criteria for basic background information. However, while the presentation is well-organized and includes essential background details, it lacks comprehensive acknowledgments or a formal conclusion summarizing the workshop's outcomes. This prevents it from reaching the highest score level.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\SusAF - workbook - V5 - english - baseline\\qwen35-9b\\eval_SusAF - workbook - V5 - english - baseline.json",
+    "content": {
+      "rouge_score": 0.1334695223694493,
+      "content_score": 3.2777777777777777,
+      "design_score": 4.111111111111111,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, progressing logically from introducing the framework to explaining its phases and specific components. However, while the background information includes the author and title, it lacks essential details such as the date, institution, and acknowledgments/conclusion. These omissions prevent the presentation from achieving the highest score, as comprehensive background information is required for a 5-point rating.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Systemumbau zum Wertekapitalismus - Der Weg zu einer besseren Welt nach Covid-19\\qwen35-9b\\eval_Systemumbau zum Wertekapitalismus - Der Weg zu einer besseren Welt nach Covid-19.json",
+    "content": {
+      "rouge_score": 0.15871284115092796,
+      "content_score": 2.3333333333333335,
+      "design_score": 3.8,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. The slides progress logically from introducing the concept of Covid-19 as an accelerant of change to discussing systemic changes and solutions such as values capitalism and the AH model. However, the summary lacks essential background information, such as the date of the presentation, acknowledgments, or a conclusion. While the author and title are provided, these details alone are insufficient to meet the higher standards of contextual completeness required for a score of 4 or 5.",
+        "score": 3
+      }
+    }
+  },
+  {
+    "path": "output\\Towards_Responsible_Publishing_Final_v30Oct\\qwen35-9b\\eval_Towards_Responsible_Publishing_Final_v30Oct.json",
+    "content": {
+      "rouge_score": 0.3577994992813607,
+      "content_score": 3.125,
+      "design_score": 4.1875,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, creating a coherent narrative that introduces the problem, outlines the vision, principles, and mission, and provides detailed steps and examples for implementation. However, while the background information includes the author and title of the presentation, it lacks comprehensive details such as the date, institution, and acknowledgments/conclusion. These missing elements prevent the presentation from achieving the highest score.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\UvA_Covid19FamilyStudy_report_Apr-Sep2020\\qwen35-9b\\eval_UvA_Covid19FamilyStudy_report_Apr-Sep2020.json",
+    "content": {
+      "rouge_score": 0.3186763324928552,
+      "content_score": 3.2941176470588234,
+      "design_score": 3.8823529411764706,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds on the previous one, creating a coherent narrative that progresses from the study's context and background to its methodology, results, and implications. The inclusion of detailed background information, such as the authors, speaker, and date, enhances the contextual understanding of the presentation. However, the presentation does not include acknowledgments or a formal conclusion, which are required for a perfect score. While the narrative is well-organized and engaging, the absence of these elements prevents it from reaching the highest level of meticulousness outlined in the scoring criteria.",
+        "score": 4
+      }
+    }
+  },
+  {
+    "path": "output\\Vision for Research Data and Software Management Training at TU Delft_v1\\qwen35-9b\\eval_Vision for Research Data and Software Management Training at TU Delft_v1.json",
+    "content": {
+      "rouge_score": 0.20818615283639488,
+      "content_score": 3.1666666666666665,
+      "design_score": 3.8333333333333335,
+      "coherence_score": {
+        "reason": "The presentation demonstrates a clear and logical structure, with smooth transitions between sections. Each slide builds upon the previous one, creating a coherent narrative that progresses logically from the overarching vision to specific details about the training framework. However, while the background information includes the author's name and the presentation title, it lacks comprehensive details such as the date, institution, and acknowledgments/conclusion. This omission prevents the presentation from achieving the highest score, as it does not fully meet the criteria for detailed and comprehensive background information.",
+        "score": 4
+      }
+    }
+  }
+]

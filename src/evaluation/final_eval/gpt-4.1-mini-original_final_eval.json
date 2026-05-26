@@ -1,0 +1,7 @@
+{
+  "model": "gpt-4.1-mini-original",
+  "avg_rouge_score": 0.20413298957816306,
+  "avg_content_score": 3.205537677724379,
+  "avg_design_score": 4.044213633056344,
+  "avg_coherence_score": 3.2717391304347827
+}

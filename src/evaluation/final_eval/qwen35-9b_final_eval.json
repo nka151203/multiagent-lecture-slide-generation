@@ -1,0 +1,7 @@
+{
+  "model": "qwen35-9b",
+  "avg_rouge_score": 0.22321079749156522,
+  "avg_content_score": 3.2217731223705486,
+  "avg_design_score": 3.9187450539477435,
+  "avg_coherence_score": 3.3333333333333335
+}

@@ -1,0 +1,9 @@
+{
+    "slidev.include": [
+        "**/slides.md",
+        "slidev/template/multi-agent.md",
+        "slide_test.md",
+        "slidev/slides.md"
+    ],
+    "python.defaultInterpreterPath": "d:\\python\\myenv\\Scripts\\python.exe"
+}

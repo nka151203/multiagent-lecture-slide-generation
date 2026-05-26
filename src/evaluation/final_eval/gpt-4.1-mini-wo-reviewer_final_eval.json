@@ -1,0 +1,7 @@
+{
+  "model": "gpt-4.1-mini-wo-reviewer",
+  "avg_rouge_score": 0.1834577604905283,
+  "avg_content_score": 3.120344674666403,
+  "avg_design_score": 3.80759052871898,
+  "avg_coherence_score": 3.2244897959183674
+}
